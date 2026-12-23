@@ -1,1 +1,1 @@
-# Funding-Rate-
+# How-to-Funding-Rate
